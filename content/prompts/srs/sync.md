@@ -1,0 +1,5 @@
+- given srs document
+- given code
+- update srs to be in sync with code
+  - write precise list with description of what code does
+  - ignore implementation details

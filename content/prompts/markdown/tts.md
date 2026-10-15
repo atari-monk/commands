@@ -1,0 +1,5 @@
+- Given document in markdown.
+- Convert it to txt as content for a text-to-speech generator.
+- Make sure punctuation controls proper speech generation.
+- Remove any markers that could interfere with speech.
+- Do not change the meaning of the text.

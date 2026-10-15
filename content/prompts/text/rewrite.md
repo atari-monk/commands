@@ -1,0 +1,2 @@
+- given text
+- only rewrite it exactly as is

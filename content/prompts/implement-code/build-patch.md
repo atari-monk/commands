@@ -1,0 +1,4 @@
+- given existing codebase, file paths and feature implementation code
+- generate a unified diff patch (`.patch` file) containing all necessary changes
+- the patch must integrate the provided feature code into the existing codebase
+- ensure the patch can be applied using `git apply`

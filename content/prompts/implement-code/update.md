@@ -1,0 +1,5 @@
+- Analyze the srs and existing implementation.
+- Identify missing or incomplete srs features.
+- Implement missing features.
+- Update existing code where required by the srs.
+- Preserve existing functionality unless changes are required.

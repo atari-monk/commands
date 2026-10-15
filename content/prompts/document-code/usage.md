@@ -1,0 +1,6 @@
+- given code module
+- write code snipet with
+  - imports
+  - usage of the module
+  - basic usage should demonstrate the simplest intended API
+- output it as markdown code block

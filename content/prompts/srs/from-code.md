@@ -1,0 +1,6 @@
+- given code
+- write srs document in markdown for this code
+- adhere to srs template
+- write precise list with description of what code does
+- ignore implementation details
+- use minimal amount of words to pass informartion
