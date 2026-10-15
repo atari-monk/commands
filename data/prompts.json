@@ -1,0 +1,266 @@
+{
+  "prompts": [
+    {
+      "name": "architect",
+      "sections": [
+        {
+          "block": false,
+          "path": false,
+          "context": "architect_task"
+        },
+        {
+          "block": false,
+          "path": false,
+          "context": "architect_context"
+        },
+        {
+          "title": "# Engine Context",
+          "block": true,
+          "path": true,
+          "context": "engine"
+        },
+        {
+          "title": "# Source",
+          "block": true,
+          "path": true,
+          "context": "source"
+        }
+      ]
+    },
+    {
+      "name": "developer",
+      "sections": [
+        {
+          "block": false,
+          "path": false,
+          "context": "developer_task"
+        },
+        {
+          "block": false,
+          "path": false,
+          "context": "code_guidelines"
+        },
+        {
+          "block": false,
+          "path": false,
+          "context": "developer_context"
+        },
+        {
+          "title": "# Source",
+          "block": true,
+          "path": true,
+          "context": "source"
+        }
+      ]
+    },
+    {
+      "name": "developer_incremental",
+      "sections": [
+        {
+          "block": false,
+          "path": false,
+          "context": "developer_task"
+        },
+        {
+          "block": false,
+          "path": false,
+          "context": "code_guidelines_incremental"
+        },
+        {
+          "block": false,
+          "path": false,
+          "context": "developer_context"
+        },
+        {
+          "title": "# Source",
+          "block": true,
+          "path": true,
+          "context": "source"
+        }
+      ]
+    },
+    {
+      "name": "inspector",
+      "sections": [
+        {
+          "block": false,
+          "path": false,
+          "context": "inspector_task"
+        },
+        {
+          "block": false,
+          "path": false,
+          "context": "inspector_context"
+        },
+        {
+          "title": "# Engine Context",
+          "block": true,
+          "path": true,
+          "context": "engine"
+        },
+        {
+          "title": "# Feature",
+          "block": true,
+          "path": true,
+          "context": "source"
+        }
+      ]
+    },
+    {
+      "name": "repair",
+      "sections": [
+        {
+          "block": false,
+          "path": false,
+          "context": "repair_task"
+        },
+        {
+          "block": false,
+          "path": false,
+          "context": "repair_context"
+        },
+        {
+          "title": "# Engine Context",
+          "block": true,
+          "path": true,
+          "context": "engine"
+        },
+        {
+          "title": "# Feature",
+          "block": true,
+          "path": true,
+          "context": "source"
+        }
+      ]
+    },
+    {
+      "name": "update",
+      "sections": [
+        {
+          "block": false,
+          "path": false,
+          "context": "update_task"
+        },
+        {
+          "block": false,
+          "path": false,
+          "context": "code_guidelines"
+        },
+        {
+          "block": false,
+          "path": false,
+          "context": "update_context"
+        },
+        {
+          "title": "# Source",
+          "block": true,
+          "path": true,
+          "context": "source"
+        },
+        {
+          "title": "# Proposed",
+          "block": true,
+          "path": true,
+          "context": "source_b"
+        }
+      ]
+    },
+    {
+      "name": "md_ste",
+      "sections": [
+        {
+          "block": false,
+          "path": false,
+          "context": "md_ste_task"
+        },
+        {
+          "block": false,
+          "path": false,
+          "context": "md_ste_context"
+        }
+      ]
+    },
+    {
+      "name": "md_tts",
+      "sections": [
+        {
+          "block": false,
+          "path": false,
+          "context": "md_tts_task"
+        },
+        {
+          "block": false,
+          "path": false,
+          "context": "md_tts_context"
+        }
+      ]
+    }
+  ],
+  "contexts": [
+    {
+      "name": "code_guidelines",
+      "description": "Guidelines for coding.",
+      "files": [
+        "/home/atari-monk/atari-monk/project/commands/content/guidelines/code-style.md",
+        "/home/atari-monk/atari-monk/project/commands/content/guidelines/full-code.md"
+      ]
+    },
+    {
+      "name": "code_guidelines_incremental",
+      "description": "Guidelines for coding.",
+      "files": [
+        "/home/atari-monk/atari-monk/project/commands/content/guidelines/code-style.md",
+        "/home/atari-monk/atari-monk/project/commands/content/guidelines/partial-code.md"
+      ]
+    },
+    {
+      "name": "architect_task",
+      "description": "Generating Software Requirements Specification.",
+      "files": [
+        "/home/atari-monk/atari-monk/project/commands/content/tasks/feature-factory/architect.md"
+      ]
+    },
+    {
+      "name": "developer_task",
+      "description": "Implementing Software Requirements Specification.",
+      "files": [
+        "/home/atari-monk/atari-monk/project/commands/content/tasks/feature-factory/developer.md"
+      ]
+    },
+    {
+      "name": "inspector_task",
+      "description": "Inspecting Software Requirements Specification in Source.",
+      "files": [
+        "/home/atari-monk/atari-monk/project/commands/content/tasks/feature-factory/inspector.md"
+      ]
+    },
+    {
+      "name": "repair_task",
+      "description": "Repair errors in Source.",
+      "files": [
+        "/home/atari-monk/atari-monk/project/commands/content/tasks/feature-factory/repair.md"
+      ]
+    },
+    {
+      "name": "update_task",
+      "description": "Updating an existing implementation.",
+      "files": [
+        "/home/atari-monk/atari-monk/project/commands/content/tasks/implement-code/update.md"
+      ]
+    },
+    {
+      "name": "md_ste_task",
+      "description": "Markdown in english to Simplified Technical English (STE).",
+      "files": [
+        "/home/atari-monk/atari-monk/project/commands/content/tasks/text/md-ste.md"
+      ]
+    },
+    {
+      "name": "md_tts_task",
+      "description": "Markdown to Text to Speach (TTS)",
+      "files": [
+        "/home/atari-monk/atari-monk/project/commands/content/tasks/text/md-tts.md"
+      ]
+    }
+  ]
+}
